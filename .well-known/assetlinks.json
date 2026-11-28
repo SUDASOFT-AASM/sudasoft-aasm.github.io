@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sudasoft_aasm.twa",
+    "sha256_cert_fingerprints": ["98:90:27:16:2F:7B:CC:C1:59:19:06:B9:26:EE:01:83:FE:2B:AE:D8:27:A8:2B:22:70:C4:9F:0E:FB:9F:2D:79"]
+  }
+}]
